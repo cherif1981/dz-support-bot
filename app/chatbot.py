@@ -2,6 +2,7 @@
 import os
 from app.database import save_message
 from app.faq import load_faq, match_faq
+from app.intent import classify_intent
 from app.sentiment import analyze_sentiment
 
 DEFAULT_HANDOFF = (
@@ -16,7 +17,13 @@ def answer_message(message: str, customer_id: str = "anonymous") -> dict:
     faq_path = os.getenv("FAQ_PATH", "data/faq.json")
     faqs = load_faq(faq_path)
     sentiment, sentiment_score = analyze_sentiment(message)
-    item, confidence = match_faq(message, faqs)
+
+    intent, intent_confidence = classify_intent(message)
+    item = next((faq for faq in faqs if faq.get("id") == intent), None)
+    if item is not None:
+        confidence = intent_confidence
+    else:
+        item, confidence = match_faq(message, faqs)
 
     handed_off, reason = False, None
     if sentiment == "negative" and sentiment_score >= 0.65:
@@ -32,6 +39,7 @@ def answer_message(message: str, customer_id: str = "anonymous") -> dict:
         "handed_off": handed_off,
         "reason": reason,
         "matched_faq": item["id"] if item and not handed_off else None,
+        "intent": intent,
         "confidence": round(confidence, 2),
         "sentiment": sentiment,
     }
