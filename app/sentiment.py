@@ -6,7 +6,7 @@ NEGATIVE_TERMS = {
     "مقلق", "نشتكي", "شكوى", "نصب", "سرقتوني", "retard", "nul",
     "mauvais", "arnaque", "honte", "inadmissible", "catastrophe",
     "colere", "enerve", "remboursez", "jamais", "probleme",
-    "rani", "m9ala9", "3yit", "khayeb", "machi مليح",
+    "m9ala9", "3yit", "khayeb", "machi مليح",
 }
 STRONG_PHRASES = {"اريد التحدث مع المسؤول", "نحب نهدر مع المسؤول", "je veux un responsable"}
 
