@@ -25,6 +25,7 @@ def init_db() -> None:
 
 def save_message(customer_id: str, message: str, reply: str,
                  sentiment: str, handed_off: bool, reason: str | None) -> None:
+    init_db()
     with sqlite3.connect(_db_path()) as conn:
         conn.execute(
             """INSERT INTO conversations
