@@ -14,7 +14,7 @@ DARija_MAP = {
     # Price
     "ch7al": "prix", "chhal": "prix", "ch7el": "prix",
     "bch7al": "prix", "9adech": "prix", "9addach": "prix",
-    "قداش": "prix", "شحال": "prix", "السعر": "prix", "سوم": "prix",
+    "قداش": "prix", "شحال": "prix", "السعر": "prix", "سوم": "prix", "soum": "prix",
     # Availability and delivery
     "kayen": "disponible", "kayn": "disponible",
     "كاين": "disponible", "كاينين": "disponible",
