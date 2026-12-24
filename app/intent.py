@@ -16,7 +16,7 @@ INTENT_PHRASES = {
         "وقت العمل", "اوقات العمل", "open", "fermeture",
     ],
     "location": [
-        "adresse", "address", "عنوان", "وين المحل", "وين راكم",
+        "adresse", "address", "عنوان", "وين المحل", "وين راكم", "ou rakom",
         "ou se trouve", "location",
     ],
     "availability": [
