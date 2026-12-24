@@ -20,7 +20,7 @@ INTENT_PHRASES = {
         "ou se trouve", "location",
     ],
     "availability": [
-        "disponible", "كاين", "عندكم", "متوفر", "stock",
+        "متوفر", "متوفرة", "stock",
         "en stock",
     ],
 }
