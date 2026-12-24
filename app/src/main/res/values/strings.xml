@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DZ Support</string>
+    <string name="hint_message">اكتب رسالتك هنا...</string>
+    <string name="send">إرسال</string>
+    <string name="connection_error">تعذر الاتصال بالخادم. تأكد أن الخادم يعمل وأن عنوان API صحيح.</string>
+    <string name="empty_message">اكتب رسالة أولاً</string>
+</resources>

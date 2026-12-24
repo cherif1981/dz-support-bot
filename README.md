@@ -60,6 +60,28 @@ python -m app.telegram_bot
 
 The Telegram bot uses long polling for easy local testing. Keep the token private.
 
+## Android app
+
+The native Android client is in `app/src/main`. It sends chat messages to `POST /chat`.
+
+For a local emulator, the default API address is `http://10.0.2.2:8000`, which maps the emulator to the server on the host machine.
+
+1. Start the FastAPI server:
+
+   ```bash
+   uvicorn app.main:app --host 0.0.0.0 --port 8000
+   ```
+
+2. Open this repository in Android Studio and run the `app` module on an emulator or device.
+
+For a physical phone, change `API_BASE_URL` in `app/build.gradle` to the host computer's LAN IP, for example:
+
+```gradle
+buildConfigField "String", "API_BASE_URL", "\"http://192.168.1.20:8000\""
+```
+
+For production, use HTTPS and replace the development cleartext network configuration.
+
 ## Customize the shop
 
 Edit `data/faq.json`. Each FAQ has an ID, keywords, and a response. Replace the sample shop details with real prices, delivery rules, and opening hours.
